@@ -1,0 +1,14 @@
+{
+  "name": "hintro-mocks",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.js",
+    "dev": "bun --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "morgan": "^1.10.0"
+  }
+}
